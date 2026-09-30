@@ -192,6 +192,6 @@ Built and waiting for release:
 
 ## Author
 
-Designed and developed by **Ege [Surname]**, Computer Engineering student at TED University.
+Designed and developed by **Ege Karaca**, Computer Engineering student at TED University.
 
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [Website](https://your-website.com) · [Email](mailto:you@example.com)
+[LinkedIn](https://www.linkedin.com/in/egekaraca) · [Email](mailto:karacaegee1@gmail.com)
